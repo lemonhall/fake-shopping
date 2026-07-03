@@ -1,0 +1,33 @@
+{
+  "name": "fake-shopping",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "cf:dev": "wrangler pages dev dist --compatibility-date=2026-07-03",
+    "db:migrate:local": "wrangler d1 migrations apply fake-shopping-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply fake-shopping-db --remote"
+  },
+  "dependencies": {
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "4.20260702.1",
+    "@playwright/test": "1.61.1",
+    "@types/node": "26.1.0",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.3",
+    "typescript": "6.0.3",
+    "vite": "8.1.3",
+    "vitest": "4.1.9",
+    "wrangler": "4.107.0"
+  }
+}
