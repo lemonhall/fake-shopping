@@ -7,7 +7,7 @@
     {
       "binding": "DB",
       "database_name": "fake-shopping-db",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "6059eb8f-79e1-497c-8555-7dfca634e3b9",
       "migrations_dir": "migrations"
     }
   ]
